@@ -37,5 +37,5 @@ flowchart TD
 - Apps in the 8 chosen categories: 5428
 - Apps in other categories: 4231
 - Apps above $200 (in the 8 categories): 17
-
-[See the notebook with all graphs](https://nbviewer.org/github/AIbyAbdullah/CDC-S_project2/blob/main/Android%20app%20market%20on%20playstore.ipynb)
+  
+[See my notebook](Android%20app%20market%20on%20playstore.ipynb)
